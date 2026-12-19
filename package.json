@@ -1,0 +1,23 @@
+{
+  "name": "happy-farm-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Happy Farm - Fattening Pig Farm Management System (Next.js PWA + Node.js/Express + MongoDB)",
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n BACKEND,FRONTEND -c green,cyan \"npm run dev --workspace=@happy-farm/backend\" \"npm run dev --workspace=@happy-farm/frontend\"",
+    "dev:backend": "npm run dev --workspace=@happy-farm/backend",
+    "dev:frontend": "npm run dev --workspace=@happy-farm/frontend",
+    "build": "npm run build --workspace=@happy-farm/shared && npm run build --workspace=@happy-farm/backend && npm run build --workspace=@happy-farm/frontend",
+    "test": "npm run test --workspace=@happy-farm/shared && npm run test --workspace=@happy-farm/backend",
+    "typecheck": "npm run typecheck --workspace=@happy-farm/shared && npm run typecheck --workspace=@happy-farm/backend && npm run typecheck --workspace=@happy-farm/frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2"
+  }
+}

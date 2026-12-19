@@ -1,0 +1,19 @@
+{
+  "name": "Happy Farm — ระบบบริหารฟาร์มหมูขุน",
+  "short_name": "Happy Farm",
+  "description": "ระบบบริหารจัดการฟาร์มหมูขุนครบวงจร เล้า-คอก-รายตัว สต็อกอาหาร หักผ่อนธนาคาร และคำนวณค่าแรงอัตโนมัติ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#16A34A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
